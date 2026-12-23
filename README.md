@@ -6,7 +6,7 @@
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="banner/pc-escuro-parado.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="banner/pc-claro-parado.webp">
   <source media="(prefers-color-scheme: dark)" srcset="banner/pc-escuro.webp">
-  <img src="banner/pc-claro.webp" width="100%" alt="Guilherme Trent, Engenheiro de Software e Produto. Milhares de partículas formam uma nave, uma cidade e um planeta.">
+  <img src="banner/pc-claro.webp" width="100%" alt="Guilherme Trent, Engenheiro de Software e Produto. Milhares de partículas formam uma nave, três peixes‑dourados e uma cidade suspensa.">
 </picture>
 
 Analiso como as pessoas trabalham, desenho a interação e desenvolvo os sistemas por trás dela. Sou de Brasília e trabalho com web, aplicativos e automações.
