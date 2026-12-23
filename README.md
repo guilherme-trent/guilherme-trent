@@ -30,7 +30,7 @@ O código dos produtos é privado. Os repositórios públicos mostram as telas, 
       <a href="https://github.com/guilherme-trent/sunvoid"><img src="telas/sunvoid.webp" width="100%" alt="Painel da equipe de SUNVOID, com o que espera revisão e o que já foi aprovado. Dados fictícios."></a>
       <h3><a href="https://github.com/guilherme-trent/sunvoid">SUNVOID</a></h3>
       <p>O site, o painel da equipe e o bot de uma comunidade com mais de <b>1.700 membros</b> no Discord. Nove rotinas automáticas cuidam de notícias, ofertas e torneios.</p>
-      <p>Publicar um guia levava 40 minutos ou mais. Com o novo painel, leva <b>menos de um minuto</b>.</p>
+      <p>Montar uma build, o guia de equipamentos de um personagem, levava 40 minutos ou mais. Com o novo painel, leva <b>menos de um minuto</b>.</p>
       <p><sub>Next.js · TypeScript · PostgreSQL · Drizzle · Discord · <a href="https://sunvoid.com.br">no ar</a></sub></p>
     </td>
   </tr>
